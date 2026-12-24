@@ -1,0 +1,303 @@
+.download-page {
+  --muted: var(--text-muted);
+  --line: var(--border-subtle);
+  --link: var(--accent);
+  --link-hover: var(--accent-hover);
+
+  min-height: calc(100vh - 80px);
+  color: var(--text-primary);
+  font:
+    14px/1.55 Inter,
+    Arial,
+    sans-serif;
+  background: var(--download-bg);
+}
+
+.download-inner {
+  max-width: 1280px;
+  margin: auto;
+  padding: 28px clamp(20px, 5vw, 64px) 72px;
+}
+
+.collection-heading h2 {
+  color: var(--text-heading);
+  font-weight: 600;
+  font-size: 20px;
+  font-family: Poppins, Arial, sans-serif;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.catalog-navigation {
+  position: sticky;
+  top: 80px;
+  z-index: 10;
+  display: flex;
+  gap: 8px 20px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  background: var(--download-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.archive-actions,
+.archive-actions a,
+.file-actions > *,
+.text-action {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.version-select {
+  flex: none;
+  min-width: 245px;
+}
+
+.collection-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+}
+
+.collection-links a {
+  padding: 13px 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.collection-links a:where(:hover) {
+  color: var(--text-heading);
+}
+
+.collection-links a[aria-current="location"] {
+  color: var(--link);
+  font-weight: 600;
+  box-shadow: inset 0 -2px var(--link);
+}
+
+.catalog {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.collection-panel {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--download-panel-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  scroll-margin-top: 148px;
+}
+
+.collection-header {
+  padding: 20px clamp(16px, 3vw, 28px) 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.collection-heading,
+.list-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.archive-actions a {
+  min-height: 34px;
+  padding-inline: 8px;
+  color: var(--link);
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.archive-actions a:hover {
+  color: var(--link-hover);
+  background: var(--accent-soft);
+}
+
+.archive-actions button,
+.file-actions > * {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  color: var(--link);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.file-table {
+  width: 100%;
+  text-align: left;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.file-table td {
+  padding: 10px clamp(14px, 2vw, 28px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.file-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.file-table th {
+  height: 0;
+  padding: 0;
+}
+
+.file-table th:nth-child(2) {
+  width: 128px;
+}
+
+.file-table th:nth-child(3) {
+  width: 144px;
+}
+
+.file-table td:nth-child(2),
+.file-table td:nth-child(3) {
+  padding-inline: 12px;
+  white-space: nowrap;
+}
+
+.file-table th:last-child {
+  width: 112px;
+}
+
+.file-table tbody tr {
+  transition: background 0.18s ease;
+}
+
+.file-table tbody tr:hover {
+  background: var(--accent-soft);
+}
+
+.filename {
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+  transition: color 0.18s ease;
+}
+
+.filename:hover {
+  color: var(--link);
+}
+
+.text-action {
+  color: var(--link);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.18s ease;
+}
+
+.text-action:hover {
+  color: var(--link-hover);
+}
+
+.file-meta,
+.mobile-meta,
+.list-footer {
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.file-actions {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.file-actions > :hover,
+.archive-actions button:hover {
+  color: var(--link-hover);
+  background: var(--accent-soft);
+}
+
+.mobile-meta {
+  display: none;
+}
+
+.list-footer {
+  padding: 12px clamp(16px, 3vw, 28px);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.catalog-state {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-block: 16px;
+  color: var(--muted);
+}
+
+.download-page :is(button, a):focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+@media (width <= 1023px) {
+  .catalog-navigation {
+    top: 72px;
+  }
+}
+
+@media (width <= 600px) {
+  .download-inner {
+    padding-top: 24px;
+  }
+
+  .collection-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 8px;
+    font-size: 12px;
+  }
+
+  .collection-links a {
+    padding-block: 7px;
+  }
+
+  .collection-panel {
+    scroll-margin-top: 168px;
+  }
+
+  .file-table :is(th, td):nth-child(2),
+  .file-table :is(th, td):nth-child(3) {
+    display: none;
+  }
+
+  .file-table th:last-child {
+    width: 92px;
+  }
+
+  .file-table td.file-actions {
+    padding-inline: 0;
+  }
+
+  .file-actions > * {
+    width: 44px;
+    height: 44px;
+  }
+
+  .mobile-meta {
+    display: block;
+  }
+}
+
+.collection-panel > .catalog-state {
+  padding-inline: 24px;
+}

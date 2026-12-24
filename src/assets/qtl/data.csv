@@ -1,0 +1,106 @@
+﻿eQTL,,
+eQTLGen,eQTLGen,Blood
+BrainMeta,eQTL_BrainMeta,Brain
+GTEx v8 eQTL,eQTL_GTEx_Adipose_Subcutaneous,Adipose
+,eQTL_GTEx_Adipose_Visceral_Omentum,Adipose
+,eQTL_GTEx_Adrenal_Gland,Adrenal Gland
+,eQTL_GTEx_Artery_Aorta,Blood Vessel
+,eQTL_GTEx_Artery_Coronary,Blood Vessel
+,eQTL_GTEx_Artery_Tibial,Blood Vessel
+,eQTL_GTEx_Brain_Amygdala,Brain
+,eQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24,Brain
+,eQTL_GTEx_Brain_Caudate_basal_ganglia,Brain
+,eQTL_GTEx_Brain_Cerebellar_Hemisphere,Brain
+,eQTL_GTEx_Brain_Cerebellum,Brain
+,eQTL_GTEx_Brain_Cortex,Brain
+,eQTL_GTEx_Brain_Frontal_Cortex_BA9,Brain
+,eQTL_GTEx_Brain_Hippocampus,Brain
+,eQTL_GTEx_Brain_Hypothalamus,Brain
+,eQTL_GTEx_Brain_Nucleus_accumbens_basal_ganglia,Brain
+,eQTL_GTEx_Brain_Putamen_basal_ganglia,Brain
+,eQTL_GTEx_Brain_Spinal_cord_cervical_c-1,Brain
+,eQTL_GTEx_Brain_Substantia_nigra,Brain
+,eQTL_GTEx_Breast_Mammary_Tissue,Breast Mammary
+,eQTL_GTEx_Cells_Cultured_fibroblasts,Skin
+,eQTL_GTEx_Cells_EBV-transformed_lymphocytes,Blood Vessel
+,eQTL_GTEx_Colon_Sigmoid,Colon
+,eQTL_GTEx_Colon_Transverse,Colon
+,eQTL_GTEx_Esophagus_Gastroesophageal_Junction,Esophagus
+,eQTL_GTEx_Esophagus_Mucosa,Esophagus
+,eQTL_GTEx_Esophagus_Muscularis,Esophagus
+,eQTL_GTEx_Heart_Atrial_Appendage,Heart
+,eQTL_GTEx_Heart_Left_Ventricle,Heart
+,eQTL_GTEx_Kidney_Cortex,Kidney
+,eQTL_GTEx_Liver,Liver
+,eQTL_GTEx_Lung,Lung
+,eQTL_GTEx_Minor_Salivary_Gland,Minor Salivary Gland
+,eQTL_GTEx_Muscle_Skeletal,Muscle Skeletal
+,eQTL_GTEx_Nerve_Tibial,Nerve Tibial
+,eQTL_GTEx_Ovary,Ovary
+,eQTL_GTEx_Pancreas,Pancreas
+,eQTL_GTEx_Pituitary,Pituitary
+,eQTL_GTEx_Prostate,Prostate
+,eQTL_GTEx_Skin_Not_Sun_Exposed_Suprapubic,Skin
+,eQTL_GTEx_Skin_Sun_Exposed_Lower_leg,Skin
+,eQTL_GTEx_Small_Intestine_Terminal_Ileum,Small Intestine Terminal Ileum
+,eQTL_GTEx_Spleen,Spleen
+,eQTL_GTEx_Stomach,Stomach
+,eQTL_GTEx_Testis,Testis
+,eQTL_GTEx_Thyroid,Thyroid
+,eQTL_GTEx_Uterus,Uterus
+,eQTL_GTEx_Vagina,Vagina
+,eQTL_GTEx_Whole_Blood,Whole Blood
+sQTL,,
+BrainMeta,sQTL_BrainMeta,Brain
+GTEx v8 sQTL,sQTL_GTEx_Adipose_Subcutaneous,Adipose
+,sQTL_GTEx_Adipose_Visceral_Omentum,Adipose
+,sQTL_GTEx_Adrenal_Gland,Adrenal Gland
+,sQTL_GTEx_Artery_Aorta,Blood Vessel
+,sQTL_GTEx_Artery_Coronary,Blood Vessel
+,sQTL_GTEx_Artery_Tibial,Blood Vessel
+,sQTL_GTEx_Brain_Amygdala,Brain
+,sQTL_GTEx_Brain_Anterior_cingulate_cortex_BA24,Brain
+,sQTL_GTEx_Brain_Caudate_basal_ganglia,Brain
+,sQTL_GTEx_Brain_Cerebellar_Hemisphere,Brain
+,sQTL_GTEx_Brain_Cerebellum,Brain
+,sQTL_GTEx_Brain_Cortex,Brain
+,sQTL_GTEx_Brain_Frontal_Cortex_BA9,Brain
+,sQTL_GTEx_Brain_Hippocampus,Brain
+,sQTL_GTEx_Brain_Hypothalamus,Brain
+,sQTL_GTEx_Brain_Nucleus_accumbens_basal_ganglia,Brain
+,sQTL_GTEx_Brain_Putamen_basal_ganglia,Brain
+,sQTL_GTEx_Brain_Spinal_cord_cervical_c-1,Brain
+,sQTL_GTEx_Brain_Substantia_nigra,Brain
+,sQTL_GTEx_Breast_Mammary_Tissue,Breast Mammary
+,sQTL_GTEx_Cells_Cultured_fibroblasts,Skin
+,sQTL_GTEx_Cells_EBV-transformed_lymphocytes,Blood Vessel
+,sQTL_GTEx_Colon_Sigmoid,Colon
+,sQTL_GTEx_Colon_Transverse,Colon
+,sQTL_GTEx_Esophagus_Gastroesophageal_Junction,Esophagus
+,sQTL_GTEx_Esophagus_Mucosa,Esophagus
+,sQTL_GTEx_Esophagus_Muscularis,Esophagus
+,sQTL_GTEx_Heart_Atrial_Appendage,Heart
+,sQTL_GTEx_Heart_Left_Ventricle,Heart
+,sQTL_GTEx_Kidney_Cortex,Kidney
+,sQTL_GTEx_Liver,Liver
+,sQTL_GTEx_Lung,Lung
+,sQTL_GTEx_Minor_Salivary_Gland,Minor Salivary Gland
+,sQTL_GTEx_Muscle_Skeletal,Muscle Skeletal
+,sQTL_GTEx_Nerve_Tibial,Nerve Tibial
+,sQTL_GTEx_Ovary,Ovary
+,sQTL_GTEx_Pancreas,Pancreas
+,sQTL_GTEx_Pituitary,Pituitary
+,sQTL_GTEx_Prostate,Prostate
+,sQTL_GTEx_Skin_Not_Sun_Exposed_Suprapubic,Skin
+,sQTL_GTEx_Skin_Sun_Exposed_Lower_leg,Skin
+,sQTL_GTEx_Small_Intestine_Terminal_Ileum,Small Intestine Terminal Ileum
+,sQTL_GTEx_Spleen,Spleen
+,sQTL_GTEx_Stomach,Stomach
+,sQTL_GTEx_Testis,Testis
+,sQTL_GTEx_Thyroid,Thyroid
+,sQTL_GTEx_Uterus,Uterus
+,sQTL_GTEx_Vagina,Vagina
+,sQTL_GTEx_Whole_Blood,Whole Blood
+mQTL,,
+BrainMeta,mQTL_BrainMeta,Brain
+LBC + BSGS,mQTL_McRae,Blood
