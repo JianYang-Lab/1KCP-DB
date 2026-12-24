@@ -1,42 +1,34 @@
 # 1KCP-DB
 
-Vue 3 and TypeScript frontend for the 1KCP database. The interface supports variant and eQTL searches, interactive plots, downloads and job submission.
+**[1KCP-DB](https://yanglab.westlake.edu.cn/1kcp/)** is a database of human genetic variation built from diploid genome assemblies of **1,116 Chinese individuals** in the 1000 Chinese Pangenome Project (1KCP). The updated catalog contains approximately **61.5 million variants**, including small variants, structural variants (SVs), tandem repeats (TRs), variants nested within non-reference sequences and human leukocyte antigen (HLA) alleles. The assemblies capture variation that short reads often miss, such as differences in repeat composition and sequence changes within large insertions.
 
-This repository includes the browser application and a static server with an API proxy. The backend, research datasets and analysis pipelines are separate. Search, authentication and job submission require a compatible backend. Some links point to externally hosted resources.
+![Overview of the 1KCP-DB](1kcp-db-overview.png)
 
-## Run locally
+## Variant query and visualization
 
-Use Node.js 22, npm and Git.
+The variant browser lets you query SNVs, small indels, SVs, nested variants, TR length and motif variants, and HLA alleles in one place. Search by gene, variant ID or genomic interval, then filter by variant type or functional consequence. Open a record to inspect allele sequences, population frequencies and gene annotations. Interactive graphs show the paths of reference and alternative alleles through the pangenome, while TR plots show how repeat copy numbers vary across the population.
 
-```sh
+## eQTL query and visualization
+
+The eQTL browser provides association statistics for 15,664 genes in peripheral blood, covering both small and complex variants. Search by gene symbol or Ensembl ID to find the variant most strongly associated with a gene’s expression, or by variant ID to find the genes for which it is the lead eQTL. Filter by variant class, compare effect estimates, standard errors and *P* values, and explore nearby associations in an interactive LocusZoom plot.
+
+## Pan-variant imputation
+
+The 1KCP imputation server uses a single pan-variant reference panel to impute small variants, SVs, nested variants, TRs and high-resolution HLA alleles from the genotype data. For TRs, the server estimates both total and motif-specific copy numbers, so association studies can examine repeat length and composition separately. 
+
+## SV and TR prioritization
+
+1KCP-DB supports SV and TR prioritization using reference data from the 1KCP population. For SVs, the allele frequency of the best population match and the CADD-SV score of the submitted variant help identify rare, potentially deleterious variants. For TRs, the allele length percentile at each locus and the pure length variability index (PLVI) help identify unusually long alleles at highly variable loci.
+
+## Development
+
+The 1KCP-DB frontend uses Vue 3 and TypeScript. Search, sign-in and job submission require a separate backend. To run the frontend locally with Node.js 22 and npm, use the following commands.
+
+```bash
 npm ci --ignore-scripts
 npm run dev
 ```
 
-Open the URL printed by Vite. For local development, Vite forwards requests under `/1kcp/api` to the proxy on port 3000.
+## Contact
 
-## Build and preview
-
-```sh
-npm run build
-npm run preview
-```
-
-Open the preview URL under `/1kcp/`. The build output is in `dist/`. The preview serves static files only.
-
-## Connect a backend
-
-To serve the built application and proxy API requests, use Docker. Replace the example backend origin with one reachable from the container.
-
-```sh
-docker build -t 1kcp-db .
-docker run --rm -p 127.0.0.1:3000:3000 -e API_TARGET=http://backend:8000 1kcp-db
-```
-
-Open <http://localhost:3000/1kcp/>. The server forwards `/1kcp/api/...` to `/api/...` at the configured origin. The default origin is `http://127.0.0.1:8000`. See [API clients](src/apis) for request and response types.
-
-The backend must enforce authorization. The task maintenance flag controls the interface only. Keep private configuration out of public assets. Direct uploads require storage CORS settings that allow the frontend origin and expose the ETag header.
-
-## License
-
-See the [MIT license](LICENSE) and the [original copyright and license notice](LICENSE.original). Access to external datasets is subject to the terms of their providers.
+Jian Yang, Westlake University · [jian.yang@westlake.edu.cn](mailto:jian.yang@westlake.edu.cn)
